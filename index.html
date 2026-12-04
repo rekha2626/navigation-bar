@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main_box {
+            background-color: rgb(85, 144, 212);
+            height: 610px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        a{
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 20px;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .a {
+            background-color: rgb(5, 15, 15);
+            height: 100px;
+            width: 97%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            list-style-type: none;
+        }
+
+        .b {
+            background-color: black;
+            position: absolute;
+            list-style-type: none;
+            display: none;
+            text-align: center;                                                                                         
+        }
+        .c{
+            background-color: black;
+            list-style-type: none;
+            position: absolute;
+            left: 90px;
+            display: none;
+            text-align: center;
+        }
+        .d{
+            background-color: rgb(0, 0, 0);
+            position: absolute;
+            left: 100px;
+            list-style-type: none;
+            display: none;
+            width: 150px;
+            text-align: center;
+            padding: 0;
+        }
+        .hover1:hover .b{
+            display: block;
+        }
+        .hover2:hover .c{
+            display: block;
+        }
+        .hover3:hover .d{
+            display: block;
+        }
+        .w a{
+         
+            color: black;
+            height: 300px;
+            width: 500px;
+        }
+        .w{
+            background-color: white;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="main_box">
+        <ol class="a">
+            <li><a href="">Home</a></li>
+            <li><a href="">WordPress</a></li>
+            <li class="hover1"><a href="">Web Design+</a>
+                <ul class="b">
+                    <li><a href="">Resourse</a></li>
+                    <li><a href="">Links</a></li>
+                    <li class="hover2"><a href="">Tutorials+</a>
+                        <ol class="c">
+                            <li><a href="">HTML/CSS</a></li>
+                            <li><a href="">JQuery</a></li>
+                            <li class="hover3"><a href="">Other+</a>
+                                <ul class="d">
+                                    <li><a href="">Stuff</a></li>
+                                    <li><a href="">Things</a></li>
+                                    <li class="w"><a href="">Other Stuff</a></li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </li>
+                </ul>
+            </li>
+            <li><a href="">Inspiration</a></li>
+            <li><a href="">Contact</a></li>
+            <li><a href="">About</a></li>
+        </ol>
+    </nav>
+</body>
+
+</html>
